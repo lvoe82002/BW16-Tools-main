@@ -1,4 +1,4 @@
-# 🛠️ [BW16-Tools](https://github.com/FlyingIceyyds/BW16-Tools)
+# 🛠️ [BW16-Tools](https://github.com/lvoe82002/BW16-Tools-main)
 基于Ai-Thinker BW16-Kit RTL8720DN 的无线安全测试工具。包含WIFI功能：解除身份认证(Deauth)，信道干扰(Channel Interference)，Deauth/Disassoc帧检测(Detect)，密码钓鱼(Phishing)，认证/关联帧洪水攻击(Dos)，以及BLE功能：蓝牙弹窗攻击，蓝牙信标广播等。仅用于安全性研究和教育目的，请勿滥用。使用Arduino开发。
 
 # 2025-10-22
@@ -13,26 +13,14 @@
 - [main分支](https://github.com/FlyingIceyyds/BW16-Tools/tree/main)
     - 仅包含WIFI相关功能
     - 功能稳定，无资源紧缺造成的严重故障（如内存溢出等）
-
-- [Beta分支](https://github.com/FlyingIceyyds/BW16-Tools/tree/Beta)
     - 包含蓝牙BLE相关功能（蓝牙弹窗和蓝牙信标广播）
     - 由于BW16内存资源有限，Beta版BLE功能会造成严重的内存溢出，导致部分设备出现SSID列表显示异常，无法启动，功能异常等，需自行测试
 
-**如果你只需要使用WIFI相关功能，那么请前往[releases](https://github.com/FlyingIceyyds/BW16-Tools/releases)下载最新版本Bin文件进行烧录，或克隆仓库自行编译：**
+**如果你只需要使用WIFI相关功能，那么请前往[releases](https://github.com/lvoe82002/BW16-Tools-main/releases/tag/v3.0)下载最新版本Bin文件进行烧录，或克隆仓库自行编译：**
 
 ``` bash
 git clone https://github.com/FlyingIceyyds/BW16-Tools/
 ```
-
-**如果你要使用BLE蓝牙相关功能，那么请下载此版本Bin进行烧录：[Beta 1.0](https://github.com/FlyingIceyyds/BW16-Tools/releases/tag/Beta1.0)，或克隆仓库自行编译：**
-
-``` bash
-git clone -b Beta https://github.com/FlyingIceyyds/BW16-Tools/
-```
-
-**注意：Beta版中，一些WIFI相关功能可能无法使用或工作不正常，具体因设备而异。如果不需要使用BLE蓝牙相关功能，请不要使用Beta版本！这似乎是由于内存不足引起的内存溢出，软件层面很难跟进修复。**
-
-**另外如果使用过程中遇到了一些bug，建议尝试不同版本，请尝试更换至3.0，2.1，Beta1.0，选择你认为最实用的版本**
 
 # 📌 使用须知
 本项目旨在合规前提下用于安全性研究和教育目的，请勿滥用。
@@ -158,7 +146,7 @@ git clone -b Beta https://github.com/FlyingIceyyds/BW16-Tools/
 
 ## 使用预编译bin烧录固件
 
-前往 [Releases](https://github.com/FlyingIceyyds/BW16-Tools/releases) 下载编译好的bin文件，使用任意烧录工具烧录固件
+前往 [Releases](https://github.com/lvoe82002/BW16-Tools-main/releases/tag/v3.0) 下载编译好的bin文件，使用任意烧录工具烧录固件
 - 烧录前需要按住BW16-Kit上的Burn按键不放，随后按一下RST按键进入下载模式
 
 ## 自行编译烧录固件
