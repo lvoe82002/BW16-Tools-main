@@ -10,7 +10,7 @@
 
 当前项目包含两个分支：
 
-- [main分支](https://github.com/FlyingIceyyds/BW16-Tools/tree/main)
+- [main分支](https://github.com/lvoe82002/BW16-Tools-main/tree/main)
     - 仅包含WIFI相关功能
     - 功能稳定，无资源紧缺造成的严重故障（如内存溢出等）
     - 包含蓝牙BLE相关功能（蓝牙弹窗和蓝牙信标广播）
