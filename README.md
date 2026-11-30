@@ -19,7 +19,7 @@
 **如果你只需要使用WIFI相关功能，那么请前往[releases](https://github.com/lvoe82002/BW16-Tools-main/releases/tag/v3.0)下载最新版本Bin文件进行烧录，或克隆仓库自行编译：**
 
 ``` bash
-git clone https://github.com/FlyingIceyyds/BW16-Tools/
+git clone https://github.com/lvoe82002/BW16-Tools-main/tree/main
 ```
 
 # 📌 使用须知
